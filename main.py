@@ -20,7 +20,7 @@ logging.basicConfig(level=logging.INFO)
 BOT_TOKEN = os.getenv("BOT_TOKEN") or "9226333457:AAHDKANaGN3sMa_WAhtjYvenaqi2DLAhsws"
 
 # Укажи свой канал: например, "@my_channel" или "-1001234567890"
-CHANNEL_ID = "@your_channel_username"
+CHANNEL_ID = "-1003002367650"
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
